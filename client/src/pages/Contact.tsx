@@ -71,8 +71,8 @@ export default function Contact() {
                     <div>
                       <h3 className="font-medium text-foreground mb-1">Office Location</h3>
                       <p className="text-muted-foreground">
-                        123 Wellness Blvd, Suite 200<br />
-                        San Francisco, CA 94110
+                        1/1 11 Jardine Street<br />
+                        Glasgow, G20 6JT
                       </p>
                     </div>
                   </div>
@@ -83,7 +83,7 @@ export default function Contact() {
                     </div>
                     <div>
                       <h3 className="font-medium text-foreground mb-1">Phone</h3>
-                      <p className="text-muted-foreground">(555) 123-4567</p>
+                      <p className="text-muted-foreground">07468 525 350</p>
                       <p className="text-xs text-muted-foreground mt-1">Please leave a voicemail if I am in session.</p>
                     </div>
                   </div>
@@ -94,7 +94,7 @@ export default function Contact() {
                     </div>
                     <div>
                       <h3 className="font-medium text-foreground mb-1">Email</h3>
-                      <p className="text-muted-foreground">hello@dranthony.com</p>
+                      <p className="text-muted-foreground">rebeccaanthony16@gmail.com</p>
                     </div>
                   </div>
 
@@ -161,7 +161,7 @@ export default function Contact() {
                         <FormItem>
                           <FormLabel>Phone</FormLabel>
                           <FormControl>
-                            <Input placeholder="(555) 123-4567" {...field} className="bg-secondary/10 border-border/50 focus:bg-white transition-colors h-12 rounded-xl" />
+                            <Input placeholder="07468 525 350" {...field} className="bg-secondary/10 border-border/50 focus:bg-white transition-colors h-12 rounded-xl" />
                           </FormControl>
                           <FormMessage />
                         </FormItem>

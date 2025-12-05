@@ -9,7 +9,7 @@ export default function Footer() {
           <div className="col-span-1 md:col-span-1">
             <Link href="/">
               <a className="font-serif text-2xl font-semibold tracking-tight text-foreground mb-4 block">
-                Dr. Anthony
+                Dr. Rebecca Anthony
               </a>
             </Link>
             <p className="text-muted-foreground text-sm leading-relaxed mb-6">
@@ -33,7 +33,7 @@ export default function Footer() {
             <ul className="space-y-3">
               <li>
                 <Link href="/about">
-                  <a className="text-muted-foreground hover:text-primary transition-colors text-sm">About Dr. Anthony</a>
+                  <a className="text-muted-foreground hover:text-primary transition-colors text-sm">About Dr. Rebecca Anthony</a>
                 </Link>
               </li>
               <li>
@@ -71,17 +71,17 @@ export default function Footer() {
               <li className="flex items-start gap-3">
                 <MapPin className="h-5 w-5 text-primary shrink-0 mt-0.5" />
                 <span className="text-muted-foreground text-sm">
-                  123 Wellness Blvd, Suite 200<br />
-                  San Francisco, CA 94110
+                  1/1 11 Jardine Street<br />
+                  Glasgow, G20 6JT
                 </span>
               </li>
               <li className="flex items-center gap-3">
                 <Phone className="h-5 w-5 text-primary shrink-0" />
-                <span className="text-muted-foreground text-sm">(555) 123-4567</span>
+                <span className="text-muted-foreground text-sm">07468 525 350</span>
               </li>
               <li className="flex items-center gap-3">
                 <Mail className="h-5 w-5 text-primary shrink-0" />
-                <span className="text-muted-foreground text-sm">hello@dranthony.com</span>
+                <span className="text-muted-foreground text-sm">rebeccaanthony16@gmail.com</span>
               </li>
             </ul>
           </div>
@@ -89,7 +89,7 @@ export default function Footer() {
 
         <div className="border-t border-border/40 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
           <p className="text-xs text-muted-foreground">
-            &copy; {new Date().getFullYear()} Dr. Anthony Psychology. All rights reserved.
+            &copy; {new Date().getFullYear()} Dr. Rebecca Anthony Psychology. All rights reserved.
           </p>
           <div className="flex gap-6">
             <a href="#" className="text-xs text-muted-foreground hover:text-primary transition-colors">Privacy Policy</a>

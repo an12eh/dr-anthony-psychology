@@ -28,7 +28,7 @@ export default function Home() {
               Find Clarity, Balance, <br/>and <span className="italic text-primary-foreground">Inner Peace</span>
             </h1>
             <p className="text-lg md:text-xl text-foreground/80 max-w-2xl mx-auto leading-relaxed">
-              Dr. Anthony provides a safe, compassionate space for you to explore your thoughts, heal from the past, and grow into your most authentic self.
+              Dr. Rebecca Anthony is a highly skilled Clinical Psychologist based in Glasgow, specializing in Clinical Health Psychology, Trauma, and Neurodevelopmental conditions.
             </p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4 pt-4">
               <Link href="/contact">
@@ -64,8 +64,8 @@ export default function Home() {
               </div>
               {/* Floating card */}
               <div className="absolute -bottom-8 -right-8 bg-white p-6 rounded-xl shadow-xl max-w-xs hidden md:block animate-in fade-in slide-in-from-bottom-4 delay-300 duration-700">
-                <p className="font-serif text-xl italic text-foreground mb-2">"Healing begins when we feel truly heard."</p>
-                <p className="text-sm text-muted-foreground font-medium">— Dr. Anthony</p>
+                <p className="font-serif text-xl italic text-foreground mb-2">"Sometimes it protects you, sometimes it hurts you."</p>
+                <p className="text-sm text-muted-foreground font-medium">— Dr. Rebecca Anthony</p>
               </div>
             </div>
             
@@ -74,18 +74,18 @@ export default function Home() {
                 A Sanctuary for Your Mind
               </h2>
               <p className="text-lg text-muted-foreground leading-relaxed">
-                Life can feel overwhelming, but you don't have to navigate it alone. My approach combines evidence-based clinical psychology with a warm, human-centered philosophy.
+                With extensive experience across diverse NHS settings, I provide highly specialist psychological assessment and interventions. My core expertise lies in Clinical Health Psychology (Cardiac & Chronic Pain), Forensic Mental Health, and Neurodevelopmental conditions.
               </p>
               <p className="text-lg text-muted-foreground leading-relaxed">
-                Whether you're struggling with anxiety, navigating a life transition, or seeking deeper self-understanding, I offer a grounded partnership to help you move forward with confidence.
+                I integrate evidence-based therapies including CBT, DBT, ACT, and CFT to create a tailored approach for each individual. I am dedicated to providing compassionate care within a safe, non-judgmental space.
               </p>
               
               <div className="space-y-4 pt-4">
                 {[
-                  "Evidence-based therapeutic approaches",
-                  "Safe, confidential, and non-judgmental environment",
-                  "Personalized treatment plans tailored to your needs",
-                  "Holistic focus on mind, body, and emotional well-being"
+                  "HCPC Registered Clinical Psychologist",
+                  "Specialist in Cardiac & Chronic Pain Psychology",
+                  "Expertise in Trauma, Dissociation & Psychosis",
+                  "Neurodevelopmental Assessment (ASD, ADHD)"
                 ].map((item, i) => (
                   <div key={i} className="flex items-start gap-3">
                     <div className="mt-1 bg-primary/20 p-1 rounded-full">
@@ -123,20 +123,20 @@ export default function Home() {
             {[
               {
                 icon: <Brain className="w-8 h-8 text-primary-foreground" />,
-                title: "Individual Therapy",
-                desc: "One-on-one sessions to explore personal challenges, manage symptoms, and foster self-growth.",
+                title: "Clinical Health Psychology",
+                desc: "Specialized support for managing chronic health conditions, pain, and cardiac issues.",
                 link: "/services#individual"
               },
               {
                 icon: <Heart className="w-8 h-8 text-primary-foreground" />,
-                title: "Couples Counseling",
-                desc: "Support for partners looking to improve communication, resolve conflict, and deepen connection.",
+                title: "Trauma & Dissociation",
+                desc: "Evidence-based interventions for complex trauma, dissociation, and psychosis.",
                 link: "/services#couples"
               },
               {
                 icon: <Sparkles className="w-8 h-8 text-primary-foreground" />,
-                title: "Anxiety & Stress",
-                desc: "Specialized techniques to regulate the nervous system and find calm amidst the chaos of modern life.",
+                title: "Neurodevelopmental Support",
+                desc: "Assessment and support for ASD, ADHD, and Intellectual Disabilities across the lifespan.",
                 link: "/services#anxiety"
               }
             ].map((service, i) => (

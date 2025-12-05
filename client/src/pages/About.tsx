@@ -9,7 +9,7 @@ export default function About() {
       {/* Header */}
       <section className="bg-secondary/30 py-20 md:py-28">
         <div className="container text-center max-w-3xl">
-          <h1 className="font-serif text-5xl md:text-6xl text-foreground mb-6">About Dr. Anthony</h1>
+          <h1 className="font-serif text-5xl md:text-6xl text-foreground mb-6">About Dr. Rebecca Anthony</h1>
           <p className="text-xl text-muted-foreground leading-relaxed">
             Dedicated to helping individuals navigate life's complexities with compassion, expertise, and a deep respect for the human experience.
           </p>
@@ -26,7 +26,7 @@ export default function About() {
                 <div className="rounded-2xl overflow-hidden shadow-xl aspect-[3/4]">
                   <img 
                     src="/images/office-reception.jpg" 
-                    alt="Dr. Anthony's welcoming office" 
+                    alt="Dr. Rebecca Anthony's welcoming office" 
                     className="w-full h-full object-cover"
                   />
                 </div>
@@ -36,22 +36,22 @@ export default function About() {
                     <li className="flex gap-3">
                       <GraduationCap className="w-5 h-5 text-primary shrink-0 mt-1" />
                       <div>
-                        <p className="font-medium text-foreground">Ph.D. in Clinical Psychology</p>
-                        <p className="text-sm text-muted-foreground">University of California, Berkeley</p>
+                        <p className="font-medium text-foreground">Doctorate in Clinical Psychology (DClinPsy)</p>
+                        <p className="text-sm text-muted-foreground">University of Glasgow</p>
                       </div>
                     </li>
                     <li className="flex gap-3">
                       <Award className="w-5 h-5 text-primary shrink-0 mt-1" />
                       <div>
-                        <p className="font-medium text-foreground">Licensed Psychologist</p>
-                        <p className="text-sm text-muted-foreground">California Board of Psychology (PSY 12345)</p>
+                        <p className="font-medium text-foreground">HCPC Registered Clinical Psychologist</p>
+                        <p className="text-sm text-muted-foreground">PYL047598</p>
                       </div>
                     </li>
                     <li className="flex gap-3">
                       <BookOpen className="w-5 h-5 text-primary shrink-0 mt-1" />
                       <div>
-                        <p className="font-medium text-foreground">Certified EMDR Therapist</p>
-                        <p className="text-sm text-muted-foreground">EMDR International Association</p>
+                        <p className="font-medium text-foreground">MSc Clinical Psychology</p>
+                        <p className="text-sm text-muted-foreground">University of Groningen, Netherlands</p>
                       </div>
                     </li>
                   </ul>
@@ -66,7 +66,7 @@ export default function About() {
                 I believe that therapy is a collaborative journey. It is not about "fixing" you, but rather about uncovering the strengths and resilience that already exist within you. My practice is grounded in the belief that every individual deserves to feel heard, understood, and empowered.
               </p>
               <p>
-                With over 15 years of experience in clinical psychology, I have had the privilege of walking alongside hundreds of individuals as they navigate anxiety, depression, trauma, and major life transitions. My approach is integrative, drawing from Cognitive Behavioral Therapy (CBT), mindfulness-based practices, and psychodynamic theory to create a treatment plan that is as unique as you are.
+                I am a highly skilled Clinical Psychologist with extensive experience across diverse and complex NHS settings. My work focuses on Clinical Health Psychology (specializing in cardiac, Chronic Pain, and general health) and Forensic Mental Health. I also have significant experience working with neurodevelopmental conditions (ASD, ADHD & Intellectual Disabilities) and CAMHS. I currently work with the Scottish Adult Congenital Cardiac Service (SACCS) at NHS Golden Jubilee.
               </p>
 
               <h2 className="font-serif text-3xl md:text-4xl text-foreground pt-8 mb-6">Why "Biophilic" Therapy?</h2>
@@ -74,7 +74,7 @@ export default function About() {
                 You might notice the emphasis on nature in my office and website. This is intentional. Research consistently shows that connection to nature reduces stress, lowers blood pressure, and improves mood.
               </p>
               <p>
-                I incorporate this "biophilic" approach into therapy by creating a physical environment that soothes the nervous system and by using metaphors from the natural world to help us understand cycles of growth, decay, and renewal in our own lives. Just as a plant needs the right soil, light, and water to thrive, we too need the right conditions to flourish.
+                My doctoral research, titled "Sometimes it protects you, sometimes it hurts you," explored the complex interplay between trauma, dissociative experiences, and psychosis. This academic background informs my clinical practice, allowing me to work effectively with complex presentations. I am trained in advanced psychological assessment and evidence-based interventions including CBT, DBT, ACT, and CFT.
               </p>
 
               <div className="bg-secondary/20 p-8 rounded-2xl border-l-4 border-primary my-8">

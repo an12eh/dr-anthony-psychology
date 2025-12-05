@@ -7,67 +7,67 @@ export default function Services() {
   const services = [
     {
       id: "individual",
-      title: "Individual Therapy",
+      title: "Clinical Health Psychology",
       icon: <Brain className="w-8 h-8" />,
-      description: "A one-on-one collaborative process to explore your feelings, beliefs, and behaviors.",
+      description: "Specialized psychological support for individuals living with chronic health conditions.",
       details: [
-        "Anxiety and depression management",
-        "Navigating life transitions",
-        "Self-esteem and identity work",
-        "Processing grief and loss",
-        "Stress reduction techniques"
+        "Congenital Cardiac Conditions",
+        "Chronic Pain Management",
+        "Coping with long-term health issues",
+        "Impact of physical health on mental wellbeing",
+        "Acceptance and Commitment Therapy (ACT)"
       ]
     },
     {
       id: "couples",
-      title: "Couples Counseling",
+      title: "Forensic Mental Health",
       icon: <Heart className="w-8 h-8" />,
-      description: "Helping partners improve communication, resolve conflict, and deepen intimacy.",
+      description: "Assessment and intervention for complex presentations within forensic contexts.",
       details: [
-        "Communication skills training",
-        "Conflict resolution strategies",
-        "Rebuilding trust after infidelity",
-        "Pre-marital counseling",
-        "Navigating parenthood together"
+        "Risk assessment and management",
+        "Complex trauma and personality difficulties",
+        "Working with high-risk individuals",
+        "Psychological input within forensic systems",
+        "Dialectical Behavior Therapy (DBT) informed work"
       ]
     },
     {
       id: "trauma",
-      title: "Trauma Recovery",
+      title: "Trauma & Dissociation",
       icon: <Anchor className="w-8 h-8" />,
-      description: "Specialized care to help you heal from past traumatic experiences and regain control.",
+      description: "Specialist support for complex trauma, dissociation, and psychosis.",
       details: [
-        "EMDR (Eye Movement Desensitization and Reprocessing)",
-        "Trauma-informed cognitive behavioral therapy",
-        "Somatic experiencing techniques",
-        "Safety and stabilization work",
-        "Post-traumatic growth"
+        "Understanding dissociative experiences",
+        "Trauma-informed care",
+        "Compassion Focused Therapy (CFT)",
+        "Safety and stabilization",
+        "Processing traumatic memories"
       ]
     },
     {
       id: "anxiety",
-      title: "Anxiety & Stress",
+      title: "Neurodevelopmental Conditions",
       icon: <Sparkles className="w-8 h-8" />,
-      description: "Tools and strategies to calm the nervous system and manage chronic worry.",
+      description: "Support for individuals with ASD, ADHD, and Intellectual Disabilities.",
       details: [
-        "Mindfulness-based stress reduction",
-        "Cognitive restructuring",
-        "Relaxation and breathing techniques",
-        "Exposure therapy for phobias",
-        "Panic attack management"
+        "Adapted psychological assessment",
+        "Adapted CBT and interventions",
+        "Support for families and carers",
+        "Understanding neurodivergence",
+        "Positive Behavioral Support"
       ]
     },
     {
       id: "group",
-      title: "Group Therapy",
+      title: "Child & Adolescent (CAMHS)",
       icon: <Users className="w-8 h-8" />,
-      description: "A supportive environment to connect with others facing similar challenges.",
+      description: "Psychological support for children, young people, and their families.",
       details: [
-        "Social anxiety support groups",
-        "Grief and loss circles",
-        "Mindfulness meditation groups",
-        "Women's empowerment groups",
-        "Shared learning and connection"
+        "Systemic intervention for families",
+        "Emotional regulation for young people",
+        "Support for anxiety and mood difficulties",
+        "Parenting support",
+        "Adolescent mental health"
       ]
     },
     {

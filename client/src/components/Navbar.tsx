@@ -22,7 +22,7 @@ export default function Navbar() {
         <Link href="/">
           <a className="flex items-center gap-2">
             <span className="font-serif text-2xl font-semibold tracking-tight text-foreground">
-              Dr. Anthony
+              Dr. Rebecca Anthony
             </span>
           </a>
         </Link>
