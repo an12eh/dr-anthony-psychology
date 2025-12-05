@@ -8,9 +8,9 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
           <div className="col-span-1 md:col-span-1">
             <Link href="/">
-              <a className="font-serif text-2xl font-semibold tracking-tight text-foreground mb-4 block">
+              <span className="font-serif text-2xl font-semibold tracking-tight text-foreground mb-4 block cursor-pointer">
                 Dr. Rebecca Anthony
-              </a>
+              </span>
             </Link>
             <p className="text-muted-foreground text-sm leading-relaxed mb-6">
               Providing compassionate, evidence-based psychological care to help you find clarity, balance, and healing.
@@ -32,23 +32,23 @@ export default function Footer() {
             <h3 className="font-serif text-lg font-medium mb-4 text-foreground">Quick Links</h3>
             <ul className="space-y-3">
               <li>
-                <Link href="/about">
-                  <a className="text-muted-foreground hover:text-primary transition-colors text-sm">About Dr. Rebecca Anthony</a>
+                <Link href="/about" className="text-muted-foreground hover:text-primary transition-colors text-sm">
+                  About Dr. Rebecca Anthony
                 </Link>
               </li>
               <li>
-                <Link href="/services">
-                  <a className="text-muted-foreground hover:text-primary transition-colors text-sm">Services Offered</a>
+                <Link href="/services" className="text-muted-foreground hover:text-primary transition-colors text-sm">
+                  Services Offered
                 </Link>
               </li>
               <li>
-                <Link href="/resources">
-                  <a className="text-muted-foreground hover:text-primary transition-colors text-sm">Patient Resources</a>
+                <Link href="/resources" className="text-muted-foreground hover:text-primary transition-colors text-sm">
+                  Patient Resources
                 </Link>
               </li>
               <li>
-                <Link href="/contact">
-                  <a className="text-muted-foreground hover:text-primary transition-colors text-sm">Book Appointment</a>
+                <Link href="/contact" className="text-muted-foreground hover:text-primary transition-colors text-sm">
+                  Book Appointment
                 </Link>
               </li>
             </ul>
@@ -57,11 +57,11 @@ export default function Footer() {
           <div>
             <h3 className="font-serif text-lg font-medium mb-4 text-foreground">Services</h3>
             <ul className="space-y-3">
-              <li className="text-muted-foreground text-sm">Individual Therapy</li>
-              <li className="text-muted-foreground text-sm">Couples Counseling</li>
-              <li className="text-muted-foreground text-sm">Anxiety & Depression</li>
-              <li className="text-muted-foreground text-sm">Trauma Recovery</li>
-              <li className="text-muted-foreground text-sm">Stress Management</li>
+              <li className="text-muted-foreground text-sm">Clinical Health Psychology</li>
+              <li className="text-muted-foreground text-sm">Forensic Mental Health</li>
+              <li className="text-muted-foreground text-sm">Trauma & Dissociation</li>
+              <li className="text-muted-foreground text-sm">Neurodevelopmental Support</li>
+              <li className="text-muted-foreground text-sm">Child & Adolescent (CAMHS)</li>
             </ul>
           </div>
 
